@@ -10,7 +10,7 @@ Dual-licensed MIT OR Apache-2.0. See `LICENSE-MIT` and `LICENSE-APACHE`.
 - Compose BOM 2026.12.00 (Compose 1.13.1, Material 3 1.5.0), compileSdk 37.2, targetSdk 37, minSdk 24
 - MVVM + unidirectional data flow, one `StateFlow<UiState>` per screen, state hoisting
 - Hilt (KSP) for DI, type-safe Navigation Compose, Room, DataStore, Retrofit + kotlinx-serialization, Coil
-- Observability via [spectro-kotlin](https://github.com/auricvex/spectro-kotlin) 0.2.0: traces and logs over OTLP, console-only by default (see "Observability")
+- Observability via [spectro-kotlin](https://github.com/auricvex-labs/spectro-kotlin) 0.2.0: traces and logs over OTLP, console-only by default (see "Observability")
 - Dependency versions live in `gradle/libs.versions.toml`, except the AGP plugin markers and the Compose BOM, which are pinned in `build-logic/convention` (the catalog cannot be consumed there)
 
 ## Quick start
@@ -60,7 +60,7 @@ Release. See `RELEASING.md`.
 ## Observability
 
 Traces and logs come from
-[spectro-kotlin](https://github.com/auricvex/spectro-kotlin), wired in
+[spectro-kotlin](https://github.com/auricvex-labs/spectro-kotlin), wired in
 two places:
 
 - `TemplateApplication.onCreate()` calls `Spectro.init { ... }` and
